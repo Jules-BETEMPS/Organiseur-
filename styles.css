@@ -1,0 +1,32 @@
+:root{--bg:#f4f5fa;--cd:#fff;--tx:#1b1d2a;--mu:#7a7f93;--bd:#e3e5ee;--ac:#4f46e5}
+[data-theme=dark]{--bg:#0f1117;--cd:#181b25;--tx:#e8eaf2;--mu:#8b90a5;--bd:#2a2e3d;--ac:#818cf8}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+body{font:15px/1.35 system-ui,sans-serif;background:var(--bg);color:var(--tx);height:100dvh;overflow:hidden}
+#app{display:flex;flex-direction:column;height:100dvh;padding-top:env(safe-area-inset-top)}
+.pane{display:none;flex:1;min-height:0;flex-direction:column}
+[data-tab=todo] #todo,[data-tab=plan] #plan{display:flex}
+#nav{display:flex;background:var(--cd);border-top:1px solid var(--bd);padding-bottom:env(safe-area-inset-bottom)}
+#nav button{flex:1;padding:13px;background:none;border:0;border-radius:0;color:var(--mu)}
+[data-tab=todo] #nav [data-v=todo],[data-tab=plan] #nav [data-v=plan]{color:var(--ac);font-weight:600}
+button,select,input,textarea{font:inherit;color:inherit;background:var(--cd);border:1px solid var(--bd);border-radius:10px;padding:8px 10px}
+button{cursor:pointer}.pri{background:var(--ac);color:#fff;border:0}
+input[type=checkbox]{width:20px;height:20px;padding:0;flex:none}
+.bar{display:flex;gap:6px;padding:8px;align-items:center}.bar input:not([type=checkbox]){flex:1;min-width:0}.bar b{flex:1;text-transform:capitalize}
+.scroll{flex:1;overflow:auto;min-height:0}.mut{color:var(--mu)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:0 8px 6px}.chip{white-space:nowrap;padding:5px 11px;border-radius:99px;background:var(--cd);border:1px solid var(--bd);font-size:13px}.chip.on{background:var(--ac);color:#fff}
+#st{padding:0 10px 4px;font-size:12px}
+.task{display:flex;gap:8px;align-items:center;margin:4px 8px;padding:9px;background:var(--cd);border-radius:12px;border-left:4px solid}.tb{flex:1;min-width:0}.tb small{display:block;color:var(--mu);font-size:12px}
+.task button{padding:4px 7px;border-radius:8px}
+.pb{display:block;height:4px;background:var(--bd);border-radius:4px;margin-top:4px}.pb u{display:block;height:100%;background:var(--ac);border-radius:4px}
+.kan{display:flex;gap:8px;padding:0 8px;overflow-x:auto;align-items:flex-start}.kc{flex:0 0 250px}.kc h4{padding:6px;color:var(--mu)}.kc .task{margin:4px 0}
+.pm{display:flex;gap:8px;align-items:center;margin:0 8px 6px;padding:8px 12px;background:var(--ac);color:#fff;border-radius:12px}.pm .pt{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pm button{padding:4px 9px}
+.dh{display:flex}.dh b{flex:1;text-align:center;font-size:12px;padding:4px 0;text-transform:capitalize}.dh .td,.mday.td span{color:var(--ac);font-weight:700}
+.hc{width:42px;flex:none;font-size:10px;color:var(--mu)}.hc div{height:48px;text-align:right;padding-right:4px}
+.tg{display:flex}.col{flex:1;position:relative;height:1152px;border-left:1px solid var(--bd);background:repeating-linear-gradient(var(--bd) 0 1px,transparent 1px 48px);min-width:0}
+.ev{position:absolute;left:2px;right:2px;border-radius:6px;padding:2px 4px;color:#fff;font-size:11px;overflow:hidden;line-height:1.2}
+.now{position:absolute;left:0;right:0;height:2px;background:#ef4444;pointer-events:none}
+.mg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;padding:4px}.mh{text-align:center;color:var(--mu);font-size:12px}.mday{min-height:62px;background:var(--cd);border-radius:6px;padding:3px;font-size:12px}.mday.dim{opacity:.4}.mday i{display:inline-block;width:7px;height:7px;border-radius:50%;margin:1px}
+.ah{padding:10px 12px 2px;text-transform:capitalize;color:var(--mu)}.ag{margin:4px 8px;padding:8px 10px;background:var(--cd);border-radius:10px;border-left:4px solid}
+.mb{position:fixed;inset:0;background:#0007;display:flex;align-items:flex-end;justify-content:center;z-index:9}.mc{background:var(--bg);width:100%;max-width:520px;max-height:92dvh;overflow:auto;padding:16px;border-radius:18px 18px 0 0;display:flex;flex-direction:column;gap:8px}
+.mc label{display:flex;flex-direction:column;font-size:12px;color:var(--mu);gap:3px;flex:1}.row{display:flex;gap:6px;align-items:center}.row>*{flex:1}
+@media(min-width:900px){#app{flex-direction:row}.pane{display:flex!important}#todo{flex:0 0 400px;border-right:1px solid var(--bd)}#plan{flex:1}#nav{display:none}.mb{align-items:center}.mc{border-radius:18px}}
